@@ -155,3 +155,4 @@ You can read it linearly (chapter 01 → 02) or jump straight to a project:
 ---
 
 Made by [Pramod Dutta](https://thetestingacademy.com/) for The Testing Academy.
+# AITesterBlueprint3xS
